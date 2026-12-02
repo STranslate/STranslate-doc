@@ -38,5 +38,6 @@
   "DejavuMoe/STranslate.Plugin.Tts.edgeTTS",
   "SuperShowMaker/STranslate.Plugin.Tts.Qwen3TTS",
   "jiapengchen-dev/STranslate.Plugin.Tts.DeepSeek",
-  "monbed/STranslate.Plugin.Ocr.DeepSeek"
+  "monbed/STranslate.Plugin.Ocr.DeepSeek",
+  "Aliesz-I/STranslate.Plugin.Translate.IndexTranslate"
 ]
