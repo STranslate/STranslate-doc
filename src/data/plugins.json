@@ -40,5 +40,6 @@
   "jiapengchen-dev/STranslate.Plugin.Tts.DeepSeek",
   "monbed/STranslate.Plugin.Ocr.DeepSeek",
   "Aliesz-I/STranslate.Plugin.Translate.IndexTranslate",
-  "Aliesz-I/STranslate.Plugin.Ocr.IndexTranslate"
+  "Aliesz-I/STranslate.Plugin.Ocr.IndexTranslate",
+  "Aliesz-I/STranslate.Plugin.Translate.DoubaoWeb"
 ]
